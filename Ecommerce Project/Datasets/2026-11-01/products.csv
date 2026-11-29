@@ -1,0 +1,56 @@
+product_id,product_name,category,unit_price,updated_at
+P101,Noise-Cancelling Headphones,Electronics,2499,2026-11-01
+P102,Ergonomic Mechanical Keyboard,Electronics,33499,2026-11-01
+P103,4K UltraWide Monitor,Electronics,4999,2026-11-01
+P104,Wireless Gaming Mouse,Electronics,11999,2026-11-01
+P105,Portable SSD 1TB,Electronics,32999,2026-11-01
+P106,Bluetooth Soundbar,Electronics,14999,2026-11-01
+P107,Smart Home Hub,Electronics,6999,2026-11-01
+P108,USB-C GaN Charger 100W,Electronics,1999,2026-11-01
+P109,Webcam 4K Pro,Electronics,1999,2026-11-01
+P110,Smart LED Desk Lamp,Electronics,9499,2026-11-01
+P111,Wi-Fi 6E Mesh Router,Electronics,11999,2026-11-01
+P112,E-Reader Paperwhite,Electronics,5499,2026-11-01
+P113,Action Camera 4K,Electronics,24999,2026-11-01
+P114,Compact Mechanical Numpad,Electronics,3499,2026-11-01
+P115,Studio Condenser Mic,Electronics,2999,2026-11-01
+P116,Standing Desk Converter,Furniture,24999,2026-11-01
+P117,Ergonomic Mesh Office Chair,Furniture,14999,2026-11-01
+P118,Monitor Riser Stand,Furniture,5499,2026-11-01
+P119,Under-Desk Cable Tray,Furniture,33499,2026-11-01
+P120,Adjustable Footrest,Furniture,15499,2026-11-01
+P121,Bookshelf Organizer,Furniture,32999,2026-11-01
+P122,Foldable Laptop Table,Furniture,15499,2026-11-01
+P123,Acoustic Desk Divider,Furniture,32999,2026-11-01
+P124,Swivel Task Stool,Furniture,2999,2026-11-01
+P125,Executive Laptop Desk,Furniture,9499,2026-11-01
+P126,Smart Fitness Watch,Wearables,33499,2026-11-01
+P127,Smart Health Ring,Wearables,7499,2026-11-01
+P128,GPS Running Watch,Wearables,6999,2026-11-01
+P129,Wireless Sport Earbuds,Wearables,12499,2026-11-01
+P130,Smart Sleep Tracker,Wearables,2499,2026-11-01
+P131,Hybrid Analog Smartwatch,Wearables,12499,2026-11-01
+P132,Heart Rate Chest Strap,Wearables,25499,2026-11-01
+P133,Smart Glasses Audio,Wearables,6999,2026-11-01
+P134,Kids GPS Tracker Watch,Wearables,33499,2026-11-01
+P135,Titanium Fitness Band,Wearables,6999,2026-11-01
+P136,USB-C Docking Station,Accessories,24999,2026-11-01
+P137,Laptop Backpack Pro,Accessories,25499,2026-11-01
+P138,Aluminum Laptop Stand,Accessories,6999,2026-11-01
+P139,Braided Thunderbolt Cable,Accessories,25499,2026-11-01
+P140,Desk Mat Extended Leather,Accessories,4999,2026-11-01
+P141,Blue Light Blocking Glasses,Accessories,25499,2026-11-01
+P142,Magnetic Phone Mount,Accessories,32999,2026-11-01
+P143,Travel Tech Organizer Pouch,Accessories,32999,2026-11-01
+P144,Multi-Device Charging Pad,Accessories,32999,2026-11-01
+P145,Screen Cleaning Kit,Accessories,7499,2026-11-01
+P146,Silicone Keyboard Cover,Accessories,1999,2026-11-01
+P147,Webcam Privacy Shutter,Accessories,3499,2026-11-01
+P148,Ergonomic Gel Wrist Rest,Accessories,7499,2026-11-01
+P149,NVMe SSD Enclosure,Accessories,11999,2026-11-01
+P150,HDMI 2.1 Ultra Cable,Accessories,4999,2026-11-01
+P151,Smart Air Purifier,Home Appliances,19499,2026-11-01
+P152,Espresso Coffee Maker,Home Appliances,19499,2026-11-01
+P153,Robotic Vacuum Cleaner,Home Appliances,3999,2026-11-01
+P154,Electric Gooseneck Kettle,Home Appliances,15499,2026-11-01
+P155,Portable Espresso Maker,Home Appliances,8999,2026-11-01
